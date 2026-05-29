@@ -1,0 +1,92 @@
+/* Cette zone organise le bloc de contact dans un espace simple et lisible. */
+.contact-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+/* Cette zone présente l'introduction du formulaire. */
+.contact-intro {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  margin: 0;
+  max-width: 720px;
+}
+
+/* Cette zone structure le formulaire en colonne. */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  background-color: var(--bg-card);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-card);
+}
+
+/* Cette zone stylise les libellés des champs. */
+.form-label {
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+}
+
+/* Cette zone harmonise les champs de saisie. */
+.form-input {
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+}
+
+/* Cette zone harmonise le champ de message. */
+.form-textarea {
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+}
+
+/* Cette zone stylise le bouton d'envoi. */
+.form-button {
+  color: var(--bg-page);
+  background-color: var(--color-accent);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: none;
+  border-radius: var(--radius-card);
+  cursor: pointer;
+  transition: background-color var(--transition-base);
+}
+
+/* Cette zone change le bouton au survol. */
+.form-button:hover {
+  background-color: var(--color-primary);
+}
+
+/* Cette zone resserre le formulaire sur les petits écrans. */
+@media (max-width: 768px) {
+  .contact-form {
+    padding-top: var(--spacing-md);
+    padding-right: var(--spacing-md);
+    padding-bottom: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+}

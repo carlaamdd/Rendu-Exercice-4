@@ -1,0 +1,88 @@
+/* Cette zone construit le pied de page. */
+.site-footer {
+  border-top: 1px solid var(--bg-card);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-md);
+}
+
+/* Cette zone organise les contenus du footer. */
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-lg);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Cette zone rassemble le nom du site et l'email. */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Cette zone stylise le nom du site dans le footer. */
+.footer-logo {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-title-sm);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Cette zone affiche l'email de contact. */
+.footer-email {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  margin: 0;
+}
+
+/* Cette zone aligne les liens répétés du site. */
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Cette zone stylise les liens du footer. */
+.footer-link {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+/* Cette zone aligne les réseaux sociaux du footer. */
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Cette zone stylise les liens sociaux du footer. */
+.footer-social-link {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+/* Cette zone gère les survols simples du footer. */
+.footer-logo:hover,
+.footer-link:hover,
+.footer-social-link:hover {
+  color: var(--color-accent);
+}
+
+/* Cette zone adapte le footer sur les petits écrans. */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+  }
+}

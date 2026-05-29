@@ -1,0 +1,65 @@
+/* Cette zone définit l'apparence générale des grands titres. */
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+}
+
+/* Cette zone harmonise les en-têtes de section. */
+.section-intro,
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Cette zone stylise les petits titres d'introduction. */
+.section-kicker {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  margin: 0;
+  text-transform: uppercase;
+}
+
+/* Cette zone règle le titre principal de la page. */
+.hero-title {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-title-lg);
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 0;
+}
+
+/* Cette zone règle le texte court sous le titre principal. */
+.hero-text {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  margin: 0;
+  max-width: 700px;
+}
+
+/* Cette zone harmonise tous les titres de section secondaires. */
+.section-title {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-title-md);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Cette zone adapte les titres pour les petits écrans. */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: var(--font-size-title-md);
+  }
+
+  .section-title {
+    font-size: var(--font-size-title-sm);
+  }
+}

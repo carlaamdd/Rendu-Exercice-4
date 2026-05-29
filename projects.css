@@ -1,0 +1,196 @@
+/* Cette zone crée la largeur générale du contenu principal. */
+.page-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: var(--spacing-xl);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-xl);
+  padding-left: var(--spacing-md);
+}
+
+/* Cette zone pose la grille principale des projets. */
+.projects-grid-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Cette zone permet au texte d'introduction de s'étendre sur toute la grille. */
+.section-intro {
+  grid-column: 1 / -1;
+}
+
+/* Cette zone stylise les cartes de projet de la galerie. */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  background-color: var(--bg-card);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-card);
+}
+
+/* Cette zone règle la présentation des images de projet. */
+.project-image {
+  border-radius: var(--radius-card);
+}
+
+/* Cette zone met en forme les légendes des images. */
+.project-caption {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Cette zone règle les titres des cartes de projet. */
+.project-title {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-title-sm);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Cette zone règle les descriptions des cartes de projet. */
+.project-description {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Cette zone crée un bloc simple pour la présentation. */
+.about-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+/* Cette zone met en forme le texte long de présentation. */
+.about-text {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.8;
+  margin: 0;
+  max-width: 800px;
+}
+
+/* Cette zone pose la grille des services en trois colonnes. */
+.services-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Cette zone permet au titre de la section services de prendre toute la largeur. */
+.services-section .section-heading {
+  grid-column: 1 / -1;
+}
+
+/* Cette zone stylise chaque service comme une carte lisible. */
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  background-color: var(--bg-card);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-card);
+}
+
+/* Cette zone règle les titres des services. */
+.service-title {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-title-sm);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Cette zone règle les textes descriptifs des services. */
+.service-description {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Cette zone pose la grille des projets mis en avant. */
+.featured-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Cette zone permet au titre de la section mise en avant de prendre toute la largeur. */
+.featured-section .section-heading {
+  grid-column: 1 / -1;
+}
+
+/* Cette zone stylise les cartes de la sélection finale. */
+.featured-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  background-color: var(--bg-card);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-card);
+}
+
+/* Cette zone règle la présentation des images mises en avant. */
+.featured-image {
+  border-radius: var(--radius-card);
+}
+
+/* Cette zone met en forme les légendes des projets mis en avant. */
+.featured-caption {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Cette zone règle les titres des projets mis en avant. */
+.featured-title {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-title-sm);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Cette zone règle les descriptions des projets mis en avant. */
+.featured-description {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Cette zone adapte toutes les grilles sur les petits écrans. */
+@media (max-width: 768px) {
+  .page-main {
+    padding-top: var(--spacing-lg);
+    padding-right: var(--spacing-md);
+    padding-bottom: var(--spacing-lg);
+    padding-left: var(--spacing-md);
+  }
+
+  .projects-grid-section,
+  .services-section,
+  .featured-section {
+    grid-template-columns: 1fr;
+  }
+}

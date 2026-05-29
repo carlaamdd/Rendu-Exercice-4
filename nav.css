@@ -1,0 +1,95 @@
+/* Cette zone garde la navigation visible pendant le défilement. */
+.site-header {
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--bg-card);
+}
+
+/* Cette zone organise les éléments de navigation sur une seule ligne. */
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-md);
+}
+
+/* Cette zone regroupe les réseaux sociaux à gauche. */
+.nav-group {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+/* Cette zone stylise les liens courts des réseaux sociaux. */
+.nav-social {
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+/* Cette zone met en avant le nom du site au centre. */
+.site-logo {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-title-sm);
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+}
+
+/* Cette zone crée le bouton d'action principal. */
+.nav-action {
+  color: var(--bg-page);
+  background-color: var(--color-accent);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  text-decoration: none;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border-radius: var(--radius-card);
+  transition: background-color var(--transition-base);
+}
+
+/* Cette zone gère les survols simples de la navigation. */
+.nav-social:hover,
+.site-logo:hover {
+  color: var(--color-accent);
+}
+
+/* Cette zone change la couleur du bouton au survol. */
+.nav-action:hover {
+  background-color: var(--color-primary);
+}
+
+/* Cette zone adapte la navigation sur les petits écrans. */
+@media (max-width: 768px) {
+  .site-nav {
+    padding-top: var(--spacing-sm);
+    padding-right: var(--spacing-md);
+    padding-bottom: var(--spacing-sm);
+    padding-left: var(--spacing-md);
+  }
+
+  .nav-social {
+    font-size: var(--font-size-base);
+  }
+
+  .site-logo {
+    font-size: var(--font-size-base);
+  }
+
+  .nav-action {
+    padding-top: var(--spacing-sm);
+    padding-right: var(--spacing-sm);
+    padding-bottom: var(--spacing-sm);
+    padding-left: var(--spacing-sm);
+  }
+}
